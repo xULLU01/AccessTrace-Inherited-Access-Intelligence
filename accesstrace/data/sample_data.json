@@ -1,0 +1,3016 @@
+{
+  "metadata": {
+    "title": "AccessTrace Synthetic Demonstration Environment",
+    "version": "2.0.0",
+    "synthetic": true,
+    "description": "Fictional records for local academic demonstration; not a real organization directory."
+  },
+  "users": [
+    {
+      "id": "U001",
+      "name": "Ali",
+      "department": "Academic",
+      "title": "Student",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U002",
+      "name": "Sara",
+      "department": "Finance",
+      "title": "Research assistant",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U003",
+      "name": "Ayaan",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U004",
+      "name": "Hira",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U005",
+      "name": "Hamza",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U006",
+      "name": "Mariam",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U007",
+      "name": "Zain",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U008",
+      "name": "Noor",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U009",
+      "name": "Usman",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U010",
+      "name": "Ayesha",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U011",
+      "name": "Bilal",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U012",
+      "name": "Fatima",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U013",
+      "name": "Daniyal",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U014",
+      "name": "Iqra",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U015",
+      "name": "Saad",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U016",
+      "name": "Laiba",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U017",
+      "name": "Omar",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U018",
+      "name": "Sana",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U019",
+      "name": "Rayan",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U020",
+      "name": "Mehak",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U021",
+      "name": "Ahmad",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U022",
+      "name": "Zoya",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U023",
+      "name": "Hassan",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U024",
+      "name": "Anaya",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U025",
+      "name": "Talha",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U026",
+      "name": "Eman",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U027",
+      "name": "Shahzaib",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U028",
+      "name": "Mina",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U029",
+      "name": "Yusuf",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U030",
+      "name": "Areeba",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U031",
+      "name": "Ibrahim",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U032",
+      "name": "Kiran",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U033",
+      "name": "Arham",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U034",
+      "name": "Mahnoor",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U035",
+      "name": "Taha",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U036",
+      "name": "Rida",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U037",
+      "name": "Farhan",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U038",
+      "name": "Amna",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U039",
+      "name": "Sameer",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U040",
+      "name": "Hafsa",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U041",
+      "name": "Kashif",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U042",
+      "name": "Alina",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U043",
+      "name": "Rehan",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U044",
+      "name": "Nimra",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U045",
+      "name": "Dawood",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U046",
+      "name": "Sehr",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U047",
+      "name": "Musa",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U048",
+      "name": "Sadia",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U049",
+      "name": "Fahad",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U050",
+      "name": "Mishal",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U051",
+      "name": "Adil",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U052",
+      "name": "Bisma",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U053",
+      "name": "Danish",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U054",
+      "name": "Eshal",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U055",
+      "name": "Feroz",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U056",
+      "name": "Gul",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U057",
+      "name": "Hammad",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U058",
+      "name": "Imaan",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U059",
+      "name": "Javeria",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U060",
+      "name": "Kamran",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U061",
+      "name": "Laraib",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U062",
+      "name": "Muneeb",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U063",
+      "name": "Naila",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U064",
+      "name": "Owais",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U065",
+      "name": "Parisa",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U066",
+      "name": "Qasim",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U067",
+      "name": "Rameez",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U068",
+      "name": "Saba",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U069",
+      "name": "Taimoor",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U070",
+      "name": "Uzma",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U071",
+      "name": "Waleed",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U072",
+      "name": "Yasmin",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U073",
+      "name": "Zubair",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U074",
+      "name": "Afnan",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U075",
+      "name": "Bushra",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U076",
+      "name": "Dua",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U077",
+      "name": "Ehtisham",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U078",
+      "name": "Fariha",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U079",
+      "name": "Gohar",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U080",
+      "name": "Hania",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U081",
+      "name": "Irfan",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U082",
+      "name": "Junaid",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U083",
+      "name": "Komal",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U084",
+      "name": "Lubna",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U085",
+      "name": "Mansoor",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U086",
+      "name": "Noreen",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U087",
+      "name": "Osman",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U088",
+      "name": "Parvez",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U089",
+      "name": "Qurat",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U090",
+      "name": "Rafay",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U091",
+      "name": "Samar",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U092",
+      "name": "Tania",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U093",
+      "name": "Umar",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U094",
+      "name": "Wajeeha",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U095",
+      "name": "Yumna",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U096",
+      "name": "Zeeshan",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U097",
+      "name": "Aqsa",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U098",
+      "name": "Babar",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U099",
+      "name": "Fizza",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U100",
+      "name": "Haris",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U101",
+      "name": "Noman",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U102",
+      "name": "Saira",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U103",
+      "name": "Adeel",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U104",
+      "name": "Zunaira",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U105",
+      "name": "Moiz",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U106",
+      "name": "Nida",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U107",
+      "name": "Rizwan",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U108",
+      "name": "Aiman",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U109",
+      "name": "Shayan",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U110",
+      "name": "Ruqayya",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U111",
+      "name": "Saima",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U112",
+      "name": "Jibran",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U113",
+      "name": "Anum",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U114",
+      "name": "Fahim",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U115",
+      "name": "Madiha",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U116",
+      "name": "Rauf",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U117",
+      "name": "Zarmeen",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U118",
+      "name": "Waqas",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U119",
+      "name": "Arooba",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U120",
+      "name": "Sarmad",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U121",
+      "name": "Aqeel",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U122",
+      "name": "Huma",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U123",
+      "name": "Asad",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U124",
+      "name": "Maham",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U125",
+      "name": "Ilyas",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U126",
+      "name": "Rimsha",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U127",
+      "name": "Naveed",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U128",
+      "name": "Sania",
+      "department": "Corporate Affairs",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U129",
+      "name": "Azlan",
+      "department": "Privacy",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U130",
+      "name": "Esha",
+      "department": "Research",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U131",
+      "name": "Sohail",
+      "department": "Academic",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U132",
+      "name": "Maryam",
+      "department": "Finance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U133",
+      "name": "Tariq",
+      "department": "Technology",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U134",
+      "name": "Zimal",
+      "department": "People",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U135",
+      "name": "Raza",
+      "department": "Operations",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U136",
+      "name": "Nashra",
+      "department": "Governance",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U137",
+      "name": "Faisal",
+      "department": "Security",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U138",
+      "name": "Areej",
+      "department": "Legal",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U139",
+      "name": "Kamil",
+      "department": "Product",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    },
+    {
+      "id": "U140",
+      "name": "Nawal",
+      "department": "Leadership",
+      "title": "Sample staff",
+      "record_type": "synthetic_sample"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G001",
+      "name": "Students",
+      "department": "Academic"
+    },
+    {
+      "id": "G002",
+      "name": "Department Members",
+      "department": "Academic"
+    },
+    {
+      "id": "G003",
+      "name": "Audit Reviewers",
+      "department": "Governance"
+    },
+    {
+      "id": "G004",
+      "name": "Finance Analysts",
+      "department": "Finance"
+    },
+    {
+      "id": "G005",
+      "name": "Finance Approvers",
+      "department": "Finance"
+    },
+    {
+      "id": "G006",
+      "name": "Engineering",
+      "department": "Technology"
+    },
+    {
+      "id": "G007",
+      "name": "Engineering Leads",
+      "department": "Technology"
+    },
+    {
+      "id": "G008",
+      "name": "Human Resources",
+      "department": "People"
+    },
+    {
+      "id": "G009",
+      "name": "Executives",
+      "department": "Leadership"
+    },
+    {
+      "id": "G010",
+      "name": "Interns",
+      "department": "People"
+    },
+    {
+      "id": "G011",
+      "name": "Data Science",
+      "department": "Technology"
+    },
+    {
+      "id": "G012",
+      "name": "Compliance Reviewers",
+      "department": "Governance"
+    },
+    {
+      "id": "G013",
+      "name": "Support Operations",
+      "department": "Operations"
+    },
+    {
+      "id": "G014",
+      "name": "Security Operations",
+      "department": "Security"
+    },
+    {
+      "id": "G015",
+      "name": "Legal Services",
+      "department": "Legal"
+    },
+    {
+      "id": "G016",
+      "name": "Product Management",
+      "department": "Product"
+    },
+    {
+      "id": "G017",
+      "name": "Data Governance",
+      "department": "Governance"
+    },
+    {
+      "id": "G018",
+      "name": "Customer Success",
+      "department": "Operations"
+    },
+    {
+      "id": "G019",
+      "name": "Procurement",
+      "department": "Operations"
+    },
+    {
+      "id": "G020",
+      "name": "Privacy Office",
+      "department": "Governance"
+    },
+    {
+      "id": "G021",
+      "name": "Risk Management",
+      "department": "Security"
+    },
+    {
+      "id": "G022",
+      "name": "Quality Assurance",
+      "department": "Technology"
+    },
+    {
+      "id": "G023",
+      "name": "Communications",
+      "department": "Corporate Affairs"
+    },
+    {
+      "id": "G024",
+      "name": "Cloud Operations",
+      "department": "Technology"
+    },
+    {
+      "id": "G025",
+      "name": "Graduate Researchers",
+      "department": "Academic"
+    },
+    {
+      "id": "G026",
+      "name": "Student Assistants",
+      "department": "Academic"
+    },
+    {
+      "id": "G027",
+      "name": "Data Protection",
+      "department": "Governance"
+    },
+    {
+      "id": "G028",
+      "name": "Contract Review",
+      "department": "Legal"
+    },
+    {
+      "id": "G029",
+      "name": "Incident Responders",
+      "department": "Security"
+    },
+    {
+      "id": "G030",
+      "name": "Communications Approvers",
+      "department": "Corporate Affairs"
+    }
+  ],
+  "resources": [
+    {
+      "id": "R001",
+      "name": "Department Report",
+      "department": "Academic",
+      "sensitivity": "Internal"
+    },
+    {
+      "id": "R002",
+      "name": "Employee Roster",
+      "department": "People",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R003",
+      "name": "Budget Forecast",
+      "department": "Finance",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R004",
+      "name": "Payroll Ledger",
+      "department": "Finance",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R005",
+      "name": "Source Repository",
+      "department": "Technology",
+      "sensitivity": "Internal"
+    },
+    {
+      "id": "R006",
+      "name": "Incident Archive",
+      "department": "Security",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R007",
+      "name": "Customer Export",
+      "department": "Operations",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R008",
+      "name": "Research Dataset",
+      "department": "Academic",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R009",
+      "name": "Policy Manual",
+      "department": "Governance",
+      "sensitivity": "Internal"
+    },
+    {
+      "id": "R010",
+      "name": "Access Review Register",
+      "department": "Governance",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R011",
+      "name": "Vendor Contracts",
+      "department": "Operations",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R012",
+      "name": "Security Event Logs",
+      "department": "Security",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R013",
+      "name": "Supplier Orders",
+      "department": "Operations",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R014",
+      "name": "Legal Case Files",
+      "department": "Legal",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R015",
+      "name": "Product Roadmap",
+      "department": "Product",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R016",
+      "name": "Customer Support Cases",
+      "department": "Operations",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R017",
+      "name": "Privacy Requests",
+      "department": "Governance",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R018",
+      "name": "Public Communications Plan",
+      "department": "Corporate Affairs",
+      "sensitivity": "Internal"
+    },
+    {
+      "id": "R019",
+      "name": "Admissions Records",
+      "department": "Academic",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R020",
+      "name": "Grant Proposals",
+      "department": "Academic",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R021",
+      "name": "Hiring Pipeline",
+      "department": "People",
+      "sensitivity": "Confidential"
+    },
+    {
+      "id": "R022",
+      "name": "Expense Claims",
+      "department": "Finance",
+      "sensitivity": "Internal"
+    },
+    {
+      "id": "R023",
+      "name": "Cloud Admin Console",
+      "department": "Technology",
+      "sensitivity": "Restricted"
+    },
+    {
+      "id": "R024",
+      "name": "Public Records Archive",
+      "department": "Legal",
+      "sensitivity": "Internal"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "M001",
+      "member_type": "user",
+      "member_id": "U001",
+      "group_id": "G001"
+    },
+    {
+      "id": "M002",
+      "member_type": "group",
+      "member_id": "G001",
+      "group_id": "G002"
+    },
+    {
+      "id": "M003",
+      "member_type": "user",
+      "member_id": "U002",
+      "group_id": "G001"
+    },
+    {
+      "id": "M004",
+      "member_type": "user",
+      "member_id": "U002",
+      "group_id": "G003"
+    },
+    {
+      "id": "M005",
+      "member_type": "group",
+      "member_id": "G003",
+      "group_id": "G002"
+    },
+    {
+      "id": "M006",
+      "member_type": "group",
+      "member_id": "G005",
+      "group_id": "G004"
+    },
+    {
+      "id": "M007",
+      "member_type": "group",
+      "member_id": "G007",
+      "group_id": "G006"
+    },
+    {
+      "id": "M008",
+      "member_type": "group",
+      "member_id": "G010",
+      "group_id": "G006"
+    },
+    {
+      "id": "M009",
+      "member_type": "group",
+      "member_id": "G012",
+      "group_id": "G003"
+    },
+    {
+      "id": "M010",
+      "member_type": "group",
+      "member_id": "G014",
+      "group_id": "G012"
+    },
+    {
+      "id": "M011",
+      "member_type": "group",
+      "member_id": "G013",
+      "group_id": "G002"
+    },
+    {
+      "id": "M012",
+      "member_type": "group",
+      "member_id": "G011",
+      "group_id": "G006"
+    },
+    {
+      "id": "M013",
+      "member_type": "group",
+      "member_id": "G015",
+      "group_id": "G003"
+    },
+    {
+      "id": "M014",
+      "member_type": "group",
+      "member_id": "G016",
+      "group_id": "G006"
+    },
+    {
+      "id": "M015",
+      "member_type": "group",
+      "member_id": "G017",
+      "group_id": "G003"
+    },
+    {
+      "id": "M016",
+      "member_type": "group",
+      "member_id": "G018",
+      "group_id": "G013"
+    },
+    {
+      "id": "M017",
+      "member_type": "group",
+      "member_id": "G019",
+      "group_id": "G004"
+    },
+    {
+      "id": "M018",
+      "member_type": "group",
+      "member_id": "G020",
+      "group_id": "G012"
+    },
+    {
+      "id": "M019",
+      "member_type": "group",
+      "member_id": "G021",
+      "group_id": "G014"
+    },
+    {
+      "id": "M020",
+      "member_type": "group",
+      "member_id": "G022",
+      "group_id": "G006"
+    },
+    {
+      "id": "M021",
+      "member_type": "group",
+      "member_id": "G023",
+      "group_id": "G002"
+    },
+    {
+      "id": "M022",
+      "member_type": "group",
+      "member_id": "G024",
+      "group_id": "G014"
+    },
+    {
+      "id": "M023",
+      "member_type": "group",
+      "member_id": "G025",
+      "group_id": "G002"
+    },
+    {
+      "id": "M024",
+      "member_type": "group",
+      "member_id": "G026",
+      "group_id": "G001"
+    },
+    {
+      "id": "M025",
+      "member_type": "group",
+      "member_id": "G027",
+      "group_id": "G020"
+    },
+    {
+      "id": "M026",
+      "member_type": "group",
+      "member_id": "G028",
+      "group_id": "G015"
+    },
+    {
+      "id": "M027",
+      "member_type": "group",
+      "member_id": "G029",
+      "group_id": "G014"
+    },
+    {
+      "id": "M028",
+      "member_type": "group",
+      "member_id": "G030",
+      "group_id": "G023"
+    },
+    {
+      "id": "M029",
+      "member_type": "user",
+      "member_id": "U003",
+      "group_id": "G002"
+    },
+    {
+      "id": "M030",
+      "member_type": "user",
+      "member_id": "U004",
+      "group_id": "G004"
+    },
+    {
+      "id": "M031",
+      "member_type": "user",
+      "member_id": "U005",
+      "group_id": "G005"
+    },
+    {
+      "id": "M032",
+      "member_type": "user",
+      "member_id": "U006",
+      "group_id": "G006"
+    },
+    {
+      "id": "M033",
+      "member_type": "user",
+      "member_id": "U007",
+      "group_id": "G007"
+    },
+    {
+      "id": "M034",
+      "member_type": "user",
+      "member_id": "U008",
+      "group_id": "G008"
+    },
+    {
+      "id": "M035",
+      "member_type": "user",
+      "member_id": "U009",
+      "group_id": "G009"
+    },
+    {
+      "id": "M036",
+      "member_type": "user",
+      "member_id": "U010",
+      "group_id": "G010"
+    },
+    {
+      "id": "M037",
+      "member_type": "user",
+      "member_id": "U011",
+      "group_id": "G011"
+    },
+    {
+      "id": "M038",
+      "member_type": "user",
+      "member_id": "U012",
+      "group_id": "G012"
+    },
+    {
+      "id": "M039",
+      "member_type": "user",
+      "member_id": "U013",
+      "group_id": "G013"
+    },
+    {
+      "id": "M040",
+      "member_type": "user",
+      "member_id": "U014",
+      "group_id": "G014"
+    },
+    {
+      "id": "M041",
+      "member_type": "user",
+      "member_id": "U015",
+      "group_id": "G015"
+    },
+    {
+      "id": "M042",
+      "member_type": "user",
+      "member_id": "U016",
+      "group_id": "G016"
+    },
+    {
+      "id": "M043",
+      "member_type": "user",
+      "member_id": "U017",
+      "group_id": "G017"
+    },
+    {
+      "id": "M044",
+      "member_type": "user",
+      "member_id": "U018",
+      "group_id": "G018"
+    },
+    {
+      "id": "M045",
+      "member_type": "user",
+      "member_id": "U019",
+      "group_id": "G019"
+    },
+    {
+      "id": "M046",
+      "member_type": "user",
+      "member_id": "U020",
+      "group_id": "G020"
+    },
+    {
+      "id": "M047",
+      "member_type": "user",
+      "member_id": "U021",
+      "group_id": "G021"
+    },
+    {
+      "id": "M048",
+      "member_type": "user",
+      "member_id": "U022",
+      "group_id": "G022"
+    },
+    {
+      "id": "M049",
+      "member_type": "user",
+      "member_id": "U023",
+      "group_id": "G023"
+    },
+    {
+      "id": "M050",
+      "member_type": "user",
+      "member_id": "U024",
+      "group_id": "G024"
+    },
+    {
+      "id": "M051",
+      "member_type": "user",
+      "member_id": "U025",
+      "group_id": "G028"
+    },
+    {
+      "id": "M052",
+      "member_type": "user",
+      "member_id": "U026",
+      "group_id": "G005"
+    },
+    {
+      "id": "M053",
+      "member_type": "user",
+      "member_id": "U027",
+      "group_id": "G012"
+    },
+    {
+      "id": "M054",
+      "member_type": "user",
+      "member_id": "U028",
+      "group_id": "G019"
+    },
+    {
+      "id": "M055",
+      "member_type": "user",
+      "member_id": "U028",
+      "group_id": "G030"
+    },
+    {
+      "id": "M056",
+      "member_type": "user",
+      "member_id": "U029",
+      "group_id": "G026"
+    },
+    {
+      "id": "M057",
+      "member_type": "user",
+      "member_id": "U030",
+      "group_id": "G003"
+    },
+    {
+      "id": "M058",
+      "member_type": "user",
+      "member_id": "U031",
+      "group_id": "G010"
+    },
+    {
+      "id": "M059",
+      "member_type": "user",
+      "member_id": "U032",
+      "group_id": "G017"
+    },
+    {
+      "id": "M060",
+      "member_type": "user",
+      "member_id": "U032",
+      "group_id": "G012"
+    },
+    {
+      "id": "M061",
+      "member_type": "user",
+      "member_id": "U033",
+      "group_id": "G024"
+    },
+    {
+      "id": "M062",
+      "member_type": "user",
+      "member_id": "U034",
+      "group_id": "G001"
+    },
+    {
+      "id": "M063",
+      "member_type": "user",
+      "member_id": "U035",
+      "group_id": "G008"
+    },
+    {
+      "id": "M064",
+      "member_type": "user",
+      "member_id": "U036",
+      "group_id": "G015"
+    },
+    {
+      "id": "M065",
+      "member_type": "user",
+      "member_id": "U036",
+      "group_id": "G024"
+    },
+    {
+      "id": "M066",
+      "member_type": "user",
+      "member_id": "U037",
+      "group_id": "G022"
+    },
+    {
+      "id": "M067",
+      "member_type": "user",
+      "member_id": "U038",
+      "group_id": "G029"
+    },
+    {
+      "id": "M068",
+      "member_type": "user",
+      "member_id": "U039",
+      "group_id": "G006"
+    },
+    {
+      "id": "M069",
+      "member_type": "user",
+      "member_id": "U040",
+      "group_id": "G013"
+    },
+    {
+      "id": "M070",
+      "member_type": "user",
+      "member_id": "U040",
+      "group_id": "G006"
+    },
+    {
+      "id": "M071",
+      "member_type": "user",
+      "member_id": "U041",
+      "group_id": "G020"
+    },
+    {
+      "id": "M072",
+      "member_type": "user",
+      "member_id": "U042",
+      "group_id": "G027"
+    },
+    {
+      "id": "M073",
+      "member_type": "user",
+      "member_id": "U043",
+      "group_id": "G004"
+    },
+    {
+      "id": "M074",
+      "member_type": "user",
+      "member_id": "U044",
+      "group_id": "G011"
+    },
+    {
+      "id": "M075",
+      "member_type": "user",
+      "member_id": "U044",
+      "group_id": "G018"
+    },
+    {
+      "id": "M076",
+      "member_type": "user",
+      "member_id": "U045",
+      "group_id": "G018"
+    },
+    {
+      "id": "M077",
+      "member_type": "user",
+      "member_id": "U046",
+      "group_id": "G025"
+    },
+    {
+      "id": "M078",
+      "member_type": "user",
+      "member_id": "U047",
+      "group_id": "G002"
+    },
+    {
+      "id": "M079",
+      "member_type": "user",
+      "member_id": "U048",
+      "group_id": "G009"
+    },
+    {
+      "id": "M080",
+      "member_type": "user",
+      "member_id": "U048",
+      "group_id": "G030"
+    },
+    {
+      "id": "M081",
+      "member_type": "user",
+      "member_id": "U049",
+      "group_id": "G016"
+    },
+    {
+      "id": "M082",
+      "member_type": "user",
+      "member_id": "U050",
+      "group_id": "G023"
+    },
+    {
+      "id": "M083",
+      "member_type": "user",
+      "member_id": "U051",
+      "group_id": "G030"
+    },
+    {
+      "id": "M084",
+      "member_type": "user",
+      "member_id": "U052",
+      "group_id": "G007"
+    },
+    {
+      "id": "M085",
+      "member_type": "user",
+      "member_id": "U052",
+      "group_id": "G012"
+    },
+    {
+      "id": "M086",
+      "member_type": "user",
+      "member_id": "U053",
+      "group_id": "G014"
+    },
+    {
+      "id": "M087",
+      "member_type": "user",
+      "member_id": "U054",
+      "group_id": "G021"
+    },
+    {
+      "id": "M088",
+      "member_type": "user",
+      "member_id": "U055",
+      "group_id": "G028"
+    },
+    {
+      "id": "M089",
+      "member_type": "user",
+      "member_id": "U056",
+      "group_id": "G005"
+    },
+    {
+      "id": "M090",
+      "member_type": "user",
+      "member_id": "U056",
+      "group_id": "G024"
+    },
+    {
+      "id": "M091",
+      "member_type": "user",
+      "member_id": "U057",
+      "group_id": "G012"
+    },
+    {
+      "id": "M092",
+      "member_type": "user",
+      "member_id": "U058",
+      "group_id": "G019"
+    },
+    {
+      "id": "M093",
+      "member_type": "user",
+      "member_id": "U059",
+      "group_id": "G026"
+    },
+    {
+      "id": "M094",
+      "member_type": "user",
+      "member_id": "U060",
+      "group_id": "G003"
+    },
+    {
+      "id": "M095",
+      "member_type": "user",
+      "member_id": "U060",
+      "group_id": "G006"
+    },
+    {
+      "id": "M096",
+      "member_type": "user",
+      "member_id": "U061",
+      "group_id": "G010"
+    },
+    {
+      "id": "M097",
+      "member_type": "user",
+      "member_id": "U062",
+      "group_id": "G017"
+    },
+    {
+      "id": "M098",
+      "member_type": "user",
+      "member_id": "U063",
+      "group_id": "G024"
+    },
+    {
+      "id": "M099",
+      "member_type": "user",
+      "member_id": "U064",
+      "group_id": "G001"
+    },
+    {
+      "id": "M100",
+      "member_type": "user",
+      "member_id": "U064",
+      "group_id": "G018"
+    },
+    {
+      "id": "M101",
+      "member_type": "user",
+      "member_id": "U065",
+      "group_id": "G008"
+    },
+    {
+      "id": "M102",
+      "member_type": "user",
+      "member_id": "U066",
+      "group_id": "G015"
+    },
+    {
+      "id": "M103",
+      "member_type": "user",
+      "member_id": "U067",
+      "group_id": "G022"
+    },
+    {
+      "id": "M104",
+      "member_type": "user",
+      "member_id": "U068",
+      "group_id": "G029"
+    },
+    {
+      "id": "M105",
+      "member_type": "user",
+      "member_id": "U068",
+      "group_id": "G030"
+    },
+    {
+      "id": "M106",
+      "member_type": "user",
+      "member_id": "U069",
+      "group_id": "G006"
+    },
+    {
+      "id": "M107",
+      "member_type": "user",
+      "member_id": "U070",
+      "group_id": "G013"
+    },
+    {
+      "id": "M108",
+      "member_type": "user",
+      "member_id": "U071",
+      "group_id": "G020"
+    },
+    {
+      "id": "M109",
+      "member_type": "user",
+      "member_id": "U072",
+      "group_id": "G027"
+    },
+    {
+      "id": "M110",
+      "member_type": "user",
+      "member_id": "U072",
+      "group_id": "G012"
+    },
+    {
+      "id": "M111",
+      "member_type": "user",
+      "member_id": "U073",
+      "group_id": "G004"
+    },
+    {
+      "id": "M112",
+      "member_type": "user",
+      "member_id": "U074",
+      "group_id": "G011"
+    },
+    {
+      "id": "M113",
+      "member_type": "user",
+      "member_id": "U075",
+      "group_id": "G018"
+    },
+    {
+      "id": "M114",
+      "member_type": "user",
+      "member_id": "U076",
+      "group_id": "G025"
+    },
+    {
+      "id": "M115",
+      "member_type": "user",
+      "member_id": "U076",
+      "group_id": "G024"
+    },
+    {
+      "id": "M116",
+      "member_type": "user",
+      "member_id": "U077",
+      "group_id": "G002"
+    },
+    {
+      "id": "M117",
+      "member_type": "user",
+      "member_id": "U078",
+      "group_id": "G009"
+    },
+    {
+      "id": "M118",
+      "member_type": "user",
+      "member_id": "U079",
+      "group_id": "G016"
+    },
+    {
+      "id": "M119",
+      "member_type": "user",
+      "member_id": "U080",
+      "group_id": "G023"
+    },
+    {
+      "id": "M120",
+      "member_type": "user",
+      "member_id": "U080",
+      "group_id": "G006"
+    },
+    {
+      "id": "M121",
+      "member_type": "user",
+      "member_id": "U081",
+      "group_id": "G030"
+    },
+    {
+      "id": "M122",
+      "member_type": "user",
+      "member_id": "U082",
+      "group_id": "G007"
+    },
+    {
+      "id": "M123",
+      "member_type": "user",
+      "member_id": "U083",
+      "group_id": "G014"
+    },
+    {
+      "id": "M124",
+      "member_type": "user",
+      "member_id": "U084",
+      "group_id": "G021"
+    },
+    {
+      "id": "M125",
+      "member_type": "user",
+      "member_id": "U084",
+      "group_id": "G018"
+    },
+    {
+      "id": "M126",
+      "member_type": "user",
+      "member_id": "U085",
+      "group_id": "G028"
+    },
+    {
+      "id": "M127",
+      "member_type": "user",
+      "member_id": "U086",
+      "group_id": "G005"
+    },
+    {
+      "id": "M128",
+      "member_type": "user",
+      "member_id": "U087",
+      "group_id": "G012"
+    },
+    {
+      "id": "M129",
+      "member_type": "user",
+      "member_id": "U088",
+      "group_id": "G019"
+    },
+    {
+      "id": "M130",
+      "member_type": "user",
+      "member_id": "U088",
+      "group_id": "G030"
+    },
+    {
+      "id": "M131",
+      "member_type": "user",
+      "member_id": "U089",
+      "group_id": "G026"
+    },
+    {
+      "id": "M132",
+      "member_type": "user",
+      "member_id": "U090",
+      "group_id": "G003"
+    },
+    {
+      "id": "M133",
+      "member_type": "user",
+      "member_id": "U091",
+      "group_id": "G010"
+    },
+    {
+      "id": "M134",
+      "member_type": "user",
+      "member_id": "U092",
+      "group_id": "G017"
+    },
+    {
+      "id": "M135",
+      "member_type": "user",
+      "member_id": "U092",
+      "group_id": "G012"
+    },
+    {
+      "id": "M136",
+      "member_type": "user",
+      "member_id": "U093",
+      "group_id": "G024"
+    },
+    {
+      "id": "M137",
+      "member_type": "user",
+      "member_id": "U094",
+      "group_id": "G001"
+    },
+    {
+      "id": "M138",
+      "member_type": "user",
+      "member_id": "U095",
+      "group_id": "G008"
+    },
+    {
+      "id": "M139",
+      "member_type": "user",
+      "member_id": "U096",
+      "group_id": "G015"
+    },
+    {
+      "id": "M140",
+      "member_type": "user",
+      "member_id": "U096",
+      "group_id": "G024"
+    },
+    {
+      "id": "M141",
+      "member_type": "user",
+      "member_id": "U097",
+      "group_id": "G022"
+    },
+    {
+      "id": "M142",
+      "member_type": "user",
+      "member_id": "U098",
+      "group_id": "G029"
+    },
+    {
+      "id": "M143",
+      "member_type": "user",
+      "member_id": "U099",
+      "group_id": "G006"
+    },
+    {
+      "id": "M144",
+      "member_type": "user",
+      "member_id": "U100",
+      "group_id": "G013"
+    },
+    {
+      "id": "M145",
+      "member_type": "user",
+      "member_id": "U100",
+      "group_id": "G006"
+    },
+    {
+      "id": "M146",
+      "member_type": "user",
+      "member_id": "U101",
+      "group_id": "G025"
+    },
+    {
+      "id": "M147",
+      "member_type": "user",
+      "member_id": "U102",
+      "group_id": "G026"
+    },
+    {
+      "id": "M148",
+      "member_type": "user",
+      "member_id": "U103",
+      "group_id": "G027"
+    },
+    {
+      "id": "M149",
+      "member_type": "user",
+      "member_id": "U104",
+      "group_id": "G028"
+    },
+    {
+      "id": "M150",
+      "member_type": "user",
+      "member_id": "U105",
+      "group_id": "G029"
+    },
+    {
+      "id": "M151",
+      "member_type": "user",
+      "member_id": "U106",
+      "group_id": "G030"
+    },
+    {
+      "id": "M152",
+      "member_type": "user",
+      "member_id": "U107",
+      "group_id": "G002"
+    },
+    {
+      "id": "M153",
+      "member_type": "user",
+      "member_id": "U108",
+      "group_id": "G009"
+    },
+    {
+      "id": "M154",
+      "member_type": "user",
+      "member_id": "U108",
+      "group_id": "G030"
+    },
+    {
+      "id": "M155",
+      "member_type": "user",
+      "member_id": "U109",
+      "group_id": "G016"
+    },
+    {
+      "id": "M156",
+      "member_type": "user",
+      "member_id": "U110",
+      "group_id": "G023"
+    },
+    {
+      "id": "M157",
+      "member_type": "user",
+      "member_id": "U111",
+      "group_id": "G030"
+    },
+    {
+      "id": "M158",
+      "member_type": "user",
+      "member_id": "U112",
+      "group_id": "G007"
+    },
+    {
+      "id": "M159",
+      "member_type": "user",
+      "member_id": "U112",
+      "group_id": "G012"
+    },
+    {
+      "id": "M160",
+      "member_type": "user",
+      "member_id": "U113",
+      "group_id": "G014"
+    },
+    {
+      "id": "M161",
+      "member_type": "user",
+      "member_id": "U114",
+      "group_id": "G021"
+    },
+    {
+      "id": "M162",
+      "member_type": "user",
+      "member_id": "U115",
+      "group_id": "G028"
+    },
+    {
+      "id": "M163",
+      "member_type": "user",
+      "member_id": "U116",
+      "group_id": "G005"
+    },
+    {
+      "id": "M164",
+      "member_type": "user",
+      "member_id": "U116",
+      "group_id": "G024"
+    },
+    {
+      "id": "M165",
+      "member_type": "user",
+      "member_id": "U117",
+      "group_id": "G012"
+    },
+    {
+      "id": "M166",
+      "member_type": "user",
+      "member_id": "U118",
+      "group_id": "G019"
+    },
+    {
+      "id": "M167",
+      "member_type": "user",
+      "member_id": "U119",
+      "group_id": "G026"
+    },
+    {
+      "id": "M168",
+      "member_type": "user",
+      "member_id": "U120",
+      "group_id": "G003"
+    },
+    {
+      "id": "M169",
+      "member_type": "user",
+      "member_id": "U120",
+      "group_id": "G006"
+    },
+    {
+      "id": "M170",
+      "member_type": "user",
+      "member_id": "U121",
+      "group_id": "G010"
+    },
+    {
+      "id": "M171",
+      "member_type": "user",
+      "member_id": "U122",
+      "group_id": "G017"
+    },
+    {
+      "id": "M172",
+      "member_type": "user",
+      "member_id": "U123",
+      "group_id": "G024"
+    },
+    {
+      "id": "M173",
+      "member_type": "user",
+      "member_id": "U124",
+      "group_id": "G001"
+    },
+    {
+      "id": "M174",
+      "member_type": "user",
+      "member_id": "U124",
+      "group_id": "G018"
+    },
+    {
+      "id": "M175",
+      "member_type": "user",
+      "member_id": "U125",
+      "group_id": "G008"
+    },
+    {
+      "id": "M176",
+      "member_type": "user",
+      "member_id": "U126",
+      "group_id": "G015"
+    },
+    {
+      "id": "M177",
+      "member_type": "user",
+      "member_id": "U127",
+      "group_id": "G022"
+    },
+    {
+      "id": "M178",
+      "member_type": "user",
+      "member_id": "U128",
+      "group_id": "G029"
+    },
+    {
+      "id": "M179",
+      "member_type": "user",
+      "member_id": "U128",
+      "group_id": "G030"
+    },
+    {
+      "id": "M180",
+      "member_type": "user",
+      "member_id": "U129",
+      "group_id": "G006"
+    },
+    {
+      "id": "M181",
+      "member_type": "user",
+      "member_id": "U130",
+      "group_id": "G013"
+    },
+    {
+      "id": "M182",
+      "member_type": "user",
+      "member_id": "U131",
+      "group_id": "G020"
+    },
+    {
+      "id": "M183",
+      "member_type": "user",
+      "member_id": "U132",
+      "group_id": "G027"
+    },
+    {
+      "id": "M184",
+      "member_type": "user",
+      "member_id": "U132",
+      "group_id": "G012"
+    },
+    {
+      "id": "M185",
+      "member_type": "user",
+      "member_id": "U133",
+      "group_id": "G004"
+    },
+    {
+      "id": "M186",
+      "member_type": "user",
+      "member_id": "U134",
+      "group_id": "G011"
+    },
+    {
+      "id": "M187",
+      "member_type": "user",
+      "member_id": "U135",
+      "group_id": "G018"
+    },
+    {
+      "id": "M188",
+      "member_type": "user",
+      "member_id": "U136",
+      "group_id": "G025"
+    },
+    {
+      "id": "M189",
+      "member_type": "user",
+      "member_id": "U136",
+      "group_id": "G024"
+    },
+    {
+      "id": "M190",
+      "member_type": "user",
+      "member_id": "U137",
+      "group_id": "G002"
+    },
+    {
+      "id": "M191",
+      "member_type": "user",
+      "member_id": "U138",
+      "group_id": "G009"
+    },
+    {
+      "id": "M192",
+      "member_type": "user",
+      "member_id": "U139",
+      "group_id": "G016"
+    },
+    {
+      "id": "M193",
+      "member_type": "user",
+      "member_id": "U140",
+      "group_id": "G023"
+    },
+    {
+      "id": "M194",
+      "member_type": "user",
+      "member_id": "U140",
+      "group_id": "G006"
+    }
+  ],
+  "permissions": [
+    {
+      "id": "P001",
+      "subject_type": "group",
+      "subject_id": "G002",
+      "resource_id": "R001",
+      "action": "read"
+    },
+    {
+      "id": "P002",
+      "subject_type": "group",
+      "subject_id": "G002",
+      "resource_id": "R001",
+      "action": "write"
+    },
+    {
+      "id": "P003",
+      "subject_type": "group",
+      "subject_id": "G002",
+      "resource_id": "R009",
+      "action": "read"
+    },
+    {
+      "id": "P004",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R008",
+      "action": "read"
+    },
+    {
+      "id": "P005",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R010",
+      "action": "read"
+    },
+    {
+      "id": "P006",
+      "subject_type": "group",
+      "subject_id": "G004",
+      "resource_id": "R003",
+      "action": "read"
+    },
+    {
+      "id": "P007",
+      "subject_type": "group",
+      "subject_id": "G004",
+      "resource_id": "R003",
+      "action": "write"
+    },
+    {
+      "id": "P008",
+      "subject_type": "group",
+      "subject_id": "G004",
+      "resource_id": "R011",
+      "action": "read"
+    },
+    {
+      "id": "P009",
+      "subject_type": "group",
+      "subject_id": "G005",
+      "resource_id": "R003",
+      "action": "admin"
+    },
+    {
+      "id": "P010",
+      "subject_type": "group",
+      "subject_id": "G005",
+      "resource_id": "R004",
+      "action": "write"
+    },
+    {
+      "id": "P011",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R005",
+      "action": "read"
+    },
+    {
+      "id": "P012",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R005",
+      "action": "write"
+    },
+    {
+      "id": "P013",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R006",
+      "action": "read"
+    },
+    {
+      "id": "P014",
+      "subject_type": "group",
+      "subject_id": "G007",
+      "resource_id": "R005",
+      "action": "admin"
+    },
+    {
+      "id": "P015",
+      "subject_type": "group",
+      "subject_id": "G007",
+      "resource_id": "R006",
+      "action": "write"
+    },
+    {
+      "id": "P016",
+      "subject_type": "group",
+      "subject_id": "G007",
+      "resource_id": "R006",
+      "action": "admin"
+    },
+    {
+      "id": "P017",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R002",
+      "action": "read"
+    },
+    {
+      "id": "P018",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R002",
+      "action": "write"
+    },
+    {
+      "id": "P019",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R004",
+      "action": "read"
+    },
+    {
+      "id": "P020",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R001",
+      "action": "read"
+    },
+    {
+      "id": "P021",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R003",
+      "action": "read"
+    },
+    {
+      "id": "P022",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R004",
+      "action": "admin"
+    },
+    {
+      "id": "P023",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R009",
+      "action": "read"
+    },
+    {
+      "id": "P024",
+      "subject_type": "group",
+      "subject_id": "G010",
+      "resource_id": "R005",
+      "action": "read"
+    },
+    {
+      "id": "P025",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R007",
+      "action": "read"
+    },
+    {
+      "id": "P026",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R007",
+      "action": "write"
+    },
+    {
+      "id": "P027",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R008",
+      "action": "read"
+    },
+    {
+      "id": "P028",
+      "subject_type": "group",
+      "subject_id": "G012",
+      "resource_id": "R008",
+      "action": "read"
+    },
+    {
+      "id": "P029",
+      "subject_type": "group",
+      "subject_id": "G012",
+      "resource_id": "R010",
+      "action": "read"
+    },
+    {
+      "id": "P030",
+      "subject_type": "group",
+      "subject_id": "G012",
+      "resource_id": "R010",
+      "action": "write"
+    },
+    {
+      "id": "P031",
+      "subject_type": "group",
+      "subject_id": "G013",
+      "resource_id": "R011",
+      "action": "read"
+    },
+    {
+      "id": "P032",
+      "subject_type": "group",
+      "subject_id": "G013",
+      "resource_id": "R011",
+      "action": "write"
+    },
+    {
+      "id": "P033",
+      "subject_type": "group",
+      "subject_id": "G013",
+      "resource_id": "R002",
+      "action": "read"
+    },
+    {
+      "id": "P034",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R012",
+      "action": "read"
+    },
+    {
+      "id": "P035",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R012",
+      "action": "write"
+    },
+    {
+      "id": "P036",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R010",
+      "action": "admin"
+    },
+    {
+      "id": "P037",
+      "subject_type": "group",
+      "subject_id": "G015",
+      "resource_id": "R014",
+      "action": "read"
+    },
+    {
+      "id": "P038",
+      "subject_type": "group",
+      "subject_id": "G015",
+      "resource_id": "R014",
+      "action": "write"
+    },
+    {
+      "id": "P039",
+      "subject_type": "group",
+      "subject_id": "G016",
+      "resource_id": "R015",
+      "action": "read"
+    },
+    {
+      "id": "P040",
+      "subject_type": "group",
+      "subject_id": "G016",
+      "resource_id": "R015",
+      "action": "write"
+    },
+    {
+      "id": "P041",
+      "subject_type": "group",
+      "subject_id": "G017",
+      "resource_id": "R007",
+      "action": "read"
+    },
+    {
+      "id": "P042",
+      "subject_type": "group",
+      "subject_id": "G017",
+      "resource_id": "R013",
+      "action": "read"
+    },
+    {
+      "id": "P043",
+      "subject_type": "group",
+      "subject_id": "G018",
+      "resource_id": "R016",
+      "action": "read"
+    },
+    {
+      "id": "P044",
+      "subject_type": "group",
+      "subject_id": "G018",
+      "resource_id": "R016",
+      "action": "write"
+    },
+    {
+      "id": "P045",
+      "subject_type": "group",
+      "subject_id": "G019",
+      "resource_id": "R013",
+      "action": "read"
+    },
+    {
+      "id": "P046",
+      "subject_type": "group",
+      "subject_id": "G019",
+      "resource_id": "R013",
+      "action": "write"
+    },
+    {
+      "id": "P047",
+      "subject_type": "group",
+      "subject_id": "G020",
+      "resource_id": "R017",
+      "action": "read"
+    },
+    {
+      "id": "P048",
+      "subject_type": "group",
+      "subject_id": "G020",
+      "resource_id": "R017",
+      "action": "admin"
+    },
+    {
+      "id": "P049",
+      "subject_type": "group",
+      "subject_id": "G021",
+      "resource_id": "R014",
+      "action": "read"
+    },
+    {
+      "id": "P050",
+      "subject_type": "group",
+      "subject_id": "G021",
+      "resource_id": "R016",
+      "action": "read"
+    },
+    {
+      "id": "P051",
+      "subject_type": "group",
+      "subject_id": "G022",
+      "resource_id": "R015",
+      "action": "read"
+    },
+    {
+      "id": "P052",
+      "subject_type": "group",
+      "subject_id": "G022",
+      "resource_id": "R005",
+      "action": "read"
+    },
+    {
+      "id": "P053",
+      "subject_type": "group",
+      "subject_id": "G023",
+      "resource_id": "R018",
+      "action": "read"
+    },
+    {
+      "id": "P054",
+      "subject_type": "group",
+      "subject_id": "G023",
+      "resource_id": "R018",
+      "action": "write"
+    },
+    {
+      "id": "P055",
+      "subject_type": "group",
+      "subject_id": "G024",
+      "resource_id": "R012",
+      "action": "read"
+    },
+    {
+      "id": "P056",
+      "subject_type": "group",
+      "subject_id": "G024",
+      "resource_id": "R012",
+      "action": "admin"
+    },
+    {
+      "id": "P057",
+      "subject_type": "group",
+      "subject_id": "G024",
+      "resource_id": "R018",
+      "action": "read"
+    },
+    {
+      "id": "P058",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R020",
+      "action": "read"
+    },
+    {
+      "id": "P059",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R020",
+      "action": "write"
+    },
+    {
+      "id": "P060",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R008",
+      "action": "read"
+    },
+    {
+      "id": "P061",
+      "subject_type": "group",
+      "subject_id": "G026",
+      "resource_id": "R019",
+      "action": "read"
+    },
+    {
+      "id": "P062",
+      "subject_type": "group",
+      "subject_id": "G026",
+      "resource_id": "R001",
+      "action": "read"
+    },
+    {
+      "id": "P063",
+      "subject_type": "group",
+      "subject_id": "G027",
+      "resource_id": "R017",
+      "action": "read"
+    },
+    {
+      "id": "P064",
+      "subject_type": "group",
+      "subject_id": "G027",
+      "resource_id": "R017",
+      "action": "admin"
+    },
+    {
+      "id": "P065",
+      "subject_type": "group",
+      "subject_id": "G027",
+      "resource_id": "R021",
+      "action": "read"
+    },
+    {
+      "id": "P066",
+      "subject_type": "group",
+      "subject_id": "G028",
+      "resource_id": "R014",
+      "action": "read"
+    },
+    {
+      "id": "P067",
+      "subject_type": "group",
+      "subject_id": "G028",
+      "resource_id": "R014",
+      "action": "write"
+    },
+    {
+      "id": "P068",
+      "subject_type": "group",
+      "subject_id": "G028",
+      "resource_id": "R024",
+      "action": "read"
+    },
+    {
+      "id": "P069",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R006",
+      "action": "read"
+    },
+    {
+      "id": "P070",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R006",
+      "action": "write"
+    },
+    {
+      "id": "P071",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R023",
+      "action": "read"
+    },
+    {
+      "id": "P072",
+      "subject_type": "group",
+      "subject_id": "G030",
+      "resource_id": "R018",
+      "action": "read"
+    },
+    {
+      "id": "P073",
+      "subject_type": "group",
+      "subject_id": "G030",
+      "resource_id": "R018",
+      "action": "write"
+    },
+    {
+      "id": "P074",
+      "subject_type": "group",
+      "subject_id": "G030",
+      "resource_id": "R018",
+      "action": "admin"
+    },
+    {
+      "id": "P075",
+      "subject_type": "user",
+      "subject_id": "U003",
+      "resource_id": "R002",
+      "action": "read"
+    },
+    {
+      "id": "P076",
+      "subject_type": "user",
+      "subject_id": "U015",
+      "resource_id": "R011",
+      "action": "write"
+    },
+    {
+      "id": "P077",
+      "subject_type": "user",
+      "subject_id": "U022",
+      "resource_id": "R009",
+      "action": "admin"
+    },
+    {
+      "id": "P078",
+      "subject_type": "user",
+      "subject_id": "U030",
+      "resource_id": "R006",
+      "action": "read"
+    },
+    {
+      "id": "P079",
+      "subject_type": "user",
+      "subject_id": "U041",
+      "resource_id": "R010",
+      "action": "read"
+    },
+    {
+      "id": "P080",
+      "subject_type": "user",
+      "subject_id": "U050",
+      "resource_id": "R012",
+      "action": "read"
+    }
+  ]
+}

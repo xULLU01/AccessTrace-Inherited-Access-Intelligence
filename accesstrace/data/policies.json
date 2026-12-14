@@ -1,0 +1,778 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "rule_model": "explicit allow/deny; deny takes precedence"
+  },
+  "policies": [
+    {
+      "id": "POL001",
+      "subject_type": "group",
+      "subject_id": "G001",
+      "resource_id": "R001",
+      "action": "read",
+      "effect": "allow",
+      "description": "Students may read the Department Report",
+      "category": "Academic use"
+    },
+    {
+      "id": "POL002",
+      "subject_type": "user",
+      "subject_id": "U001",
+      "resource_id": "R001",
+      "action": "write",
+      "effect": "deny",
+      "description": "Ali must not write the Department Report",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL003",
+      "subject_type": "group",
+      "subject_id": "G004",
+      "resource_id": "R003",
+      "action": "read",
+      "effect": "allow",
+      "description": "Finance Analysts may read the Budget Forecast",
+      "category": "Finance access"
+    },
+    {
+      "id": "POL004",
+      "subject_type": "group",
+      "subject_id": "G004",
+      "resource_id": "R003",
+      "action": "write",
+      "effect": "allow",
+      "description": "Finance Analysts may update the Budget Forecast",
+      "category": "Finance access"
+    },
+    {
+      "id": "POL005",
+      "subject_type": "group",
+      "subject_id": "G005",
+      "resource_id": "R003",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Finance Approvers may administer the Budget Forecast",
+      "category": "Approval control"
+    },
+    {
+      "id": "POL006",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R005",
+      "action": "read",
+      "effect": "allow",
+      "description": "Engineering may read the Source Repository",
+      "category": "Engineering access"
+    },
+    {
+      "id": "POL007",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R005",
+      "action": "write",
+      "effect": "allow",
+      "description": "Engineering may update the Source Repository",
+      "category": "Engineering access"
+    },
+    {
+      "id": "POL008",
+      "subject_type": "group",
+      "subject_id": "G007",
+      "resource_id": "R005",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Engineering Leads may administer the Source Repository",
+      "category": "Privileged access"
+    },
+    {
+      "id": "POL009",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R002",
+      "action": "write",
+      "effect": "allow",
+      "description": "Human Resources may update the Employee Roster",
+      "category": "People data"
+    },
+    {
+      "id": "POL010",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R001",
+      "action": "read",
+      "effect": "allow",
+      "description": "Executives may read the Department Report",
+      "category": "Leadership access"
+    },
+    {
+      "id": "POL011",
+      "subject_type": "group",
+      "subject_id": "G010",
+      "resource_id": "R005",
+      "action": "write",
+      "effect": "deny",
+      "description": "Interns must not write the Source Repository",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL012",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R008",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Audit Reviewers must not administer the Research Dataset",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL013",
+      "subject_type": "group",
+      "subject_id": "G012",
+      "resource_id": "R008",
+      "action": "read",
+      "effect": "allow",
+      "description": "Compliance Reviewers may read the Research Dataset",
+      "category": "Compliance"
+    },
+    {
+      "id": "POL014",
+      "subject_type": "user",
+      "subject_id": "U003",
+      "resource_id": "R002",
+      "action": "read",
+      "effect": "allow",
+      "description": "Ayaan may directly read the Employee Roster",
+      "category": "Direct grant"
+    },
+    {
+      "id": "POL015",
+      "subject_type": "user",
+      "subject_id": "U005",
+      "resource_id": "R004",
+      "action": "write",
+      "effect": "allow",
+      "description": "Hamza may update the Payroll Ledger",
+      "category": "Finance access"
+    },
+    {
+      "id": "POL016",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R007",
+      "action": "write",
+      "effect": "allow",
+      "description": "Data Science may update the Customer Export",
+      "category": "Data access"
+    },
+    {
+      "id": "POL017",
+      "subject_type": "group",
+      "subject_id": "G002",
+      "resource_id": "R001",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Department Members must not administer the Department Report",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL018",
+      "subject_type": "user",
+      "subject_id": "U002",
+      "resource_id": "R003",
+      "action": "write",
+      "effect": "deny",
+      "description": "Sara must not write the Budget Forecast",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL019",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R010",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Security Operations may administer the Access Review Register",
+      "category": "Security operations"
+    },
+    {
+      "id": "POL020",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R012",
+      "action": "write",
+      "effect": "allow",
+      "description": "Security Operations may update Security Event Logs",
+      "category": "Security operations"
+    },
+    {
+      "id": "POL021",
+      "subject_type": "group",
+      "subject_id": "G006",
+      "resource_id": "R005",
+      "action": "write",
+      "effect": "deny",
+      "description": "Engineering write access requires an explicit exception review",
+      "category": "Conflicting rule example"
+    },
+    {
+      "id": "POL022",
+      "subject_type": "user",
+      "subject_id": "U004",
+      "resource_id": "R003",
+      "action": "write",
+      "effect": "deny",
+      "description": "Hira must not update the Budget Forecast",
+      "category": "Individual restriction"
+    },
+    {
+      "id": "POL023",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R010",
+      "action": "read",
+      "effect": "allow",
+      "description": "Audit Reviewers may read the Access Review Register",
+      "category": "Audit access"
+    },
+    {
+      "id": "POL024",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R010",
+      "action": "write",
+      "effect": "deny",
+      "description": "Audit Reviewers must not change the Access Review Register",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL025",
+      "subject_type": "group",
+      "subject_id": "G013",
+      "resource_id": "R011",
+      "action": "write",
+      "effect": "allow",
+      "description": "Support Operations may update Vendor Contracts",
+      "category": "Operations access"
+    },
+    {
+      "id": "POL026",
+      "subject_type": "group",
+      "subject_id": "G009",
+      "resource_id": "R004",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Executives must not administer the Payroll Ledger",
+      "category": "Sensitive payroll"
+    },
+    {
+      "id": "POL027",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R004",
+      "action": "read",
+      "effect": "deny",
+      "description": "Human Resources must not read the Payroll Ledger",
+      "category": "Sensitive payroll"
+    },
+    {
+      "id": "POL028",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R008",
+      "action": "read",
+      "effect": "allow",
+      "description": "Data Science may read the Research Dataset",
+      "category": "Research access"
+    },
+    {
+      "id": "POL029",
+      "subject_type": "group",
+      "subject_id": "G002",
+      "resource_id": "R009",
+      "action": "read",
+      "effect": "allow",
+      "description": "Department Members may read the Policy Manual",
+      "category": "General access"
+    },
+    {
+      "id": "POL030",
+      "subject_type": "group",
+      "subject_id": "G012",
+      "resource_id": "R010",
+      "action": "write",
+      "effect": "deny",
+      "description": "Compliance Reviewers must not modify the Access Review Register",
+      "category": "Compliance"
+    },
+    {
+      "id": "POL031",
+      "subject_type": "group",
+      "subject_id": "G007",
+      "resource_id": "R006",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Engineering Leads may administer the Incident Archive",
+      "category": "Incident response"
+    },
+    {
+      "id": "POL032",
+      "subject_type": "group",
+      "subject_id": "G005",
+      "resource_id": "R004",
+      "action": "write",
+      "effect": "allow",
+      "description": "Finance Approvers may update Payroll Ledger exports",
+      "category": "Finance access"
+    },
+    {
+      "id": "POL033",
+      "subject_type": "user",
+      "subject_id": "U015",
+      "resource_id": "R011",
+      "action": "write",
+      "effect": "allow",
+      "description": "Saad may update Vendor Contracts directly",
+      "category": "Direct grant"
+    },
+    {
+      "id": "POL034",
+      "subject_type": "user",
+      "subject_id": "U022",
+      "resource_id": "R009",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Zoya may administer the Policy Manual",
+      "category": "Direct grant"
+    },
+    {
+      "id": "POL035",
+      "subject_type": "group",
+      "subject_id": "G013",
+      "resource_id": "R011",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Support Operations must not administer Vendor Contracts",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL036",
+      "subject_type": "group",
+      "subject_id": "G003",
+      "resource_id": "R008",
+      "action": "read",
+      "effect": "allow",
+      "description": "Audit Reviewers may read the Research Dataset",
+      "category": "Audit access"
+    },
+    {
+      "id": "POL037",
+      "subject_type": "group",
+      "subject_id": "G001",
+      "resource_id": "R001",
+      "action": "write",
+      "effect": "deny",
+      "description": "Students must not write the Department Report",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL038",
+      "subject_type": "group",
+      "subject_id": "G011",
+      "resource_id": "R007",
+      "action": "write",
+      "effect": "deny",
+      "description": "Data exports require review before modification",
+      "category": "Data handling"
+    },
+    {
+      "id": "POL039",
+      "subject_type": "group",
+      "subject_id": "G010",
+      "resource_id": "R005",
+      "action": "read",
+      "effect": "allow",
+      "description": "Interns may read the Source Repository",
+      "category": "Intern access"
+    },
+    {
+      "id": "POL040",
+      "subject_type": "user",
+      "subject_id": "U030",
+      "resource_id": "R006",
+      "action": "read",
+      "effect": "deny",
+      "description": "Areeba must not directly read the Incident Archive",
+      "category": "Individual restriction"
+    },
+    {
+      "id": "POL041",
+      "subject_type": "group",
+      "subject_id": "G014",
+      "resource_id": "R012",
+      "action": "read",
+      "effect": "allow",
+      "description": "Security Operations may read Security Event Logs",
+      "category": "Security operations"
+    },
+    {
+      "id": "POL042",
+      "subject_type": "group",
+      "subject_id": "G008",
+      "resource_id": "R002",
+      "action": "read",
+      "effect": "allow",
+      "description": "Human Resources may read the Employee Roster",
+      "category": "People data"
+    },
+    {
+      "id": "POL043",
+      "subject_type": "user",
+      "subject_id": "U050",
+      "resource_id": "R012",
+      "action": "read",
+      "effect": "allow",
+      "description": "Mishal may directly read Security Event Logs",
+      "category": "Direct grant"
+    },
+    {
+      "id": "POL044",
+      "subject_type": "group",
+      "subject_id": "G015",
+      "resource_id": "R014",
+      "action": "read",
+      "effect": "allow",
+      "description": "Legal Services may review Legal Case Files",
+      "category": "Legal access"
+    },
+    {
+      "id": "POL045",
+      "subject_type": "group",
+      "subject_id": "G015",
+      "resource_id": "R014",
+      "action": "write",
+      "effect": "allow",
+      "description": "Legal Services may update Legal Case Files",
+      "category": "Legal access"
+    },
+    {
+      "id": "POL046",
+      "subject_type": "group",
+      "subject_id": "G015",
+      "resource_id": "R014",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Legal Services must not administer Legal Case Files",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL047",
+      "subject_type": "group",
+      "subject_id": "G016",
+      "resource_id": "R015",
+      "action": "read",
+      "effect": "allow",
+      "description": "Product Management may read the Product Roadmap",
+      "category": "Product access"
+    },
+    {
+      "id": "POL048",
+      "subject_type": "group",
+      "subject_id": "G016",
+      "resource_id": "R015",
+      "action": "write",
+      "effect": "allow",
+      "description": "Product Management may update the Product Roadmap",
+      "category": "Product access"
+    },
+    {
+      "id": "POL049",
+      "subject_type": "group",
+      "subject_id": "G017",
+      "resource_id": "R013",
+      "action": "read",
+      "effect": "allow",
+      "description": "Data Governance may review Supplier Orders",
+      "category": "Data governance"
+    },
+    {
+      "id": "POL050",
+      "subject_type": "group",
+      "subject_id": "G017",
+      "resource_id": "R013",
+      "action": "write",
+      "effect": "deny",
+      "description": "Data Governance review is read-only for Supplier Orders",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL051",
+      "subject_type": "group",
+      "subject_id": "G018",
+      "resource_id": "R016",
+      "action": "read",
+      "effect": "allow",
+      "description": "Customer Success may review support cases",
+      "category": "Customer operations"
+    },
+    {
+      "id": "POL052",
+      "subject_type": "group",
+      "subject_id": "G018",
+      "resource_id": "R016",
+      "action": "write",
+      "effect": "allow",
+      "description": "Customer Success may update support cases",
+      "category": "Customer operations"
+    },
+    {
+      "id": "POL053",
+      "subject_type": "group",
+      "subject_id": "G019",
+      "resource_id": "R013",
+      "action": "write",
+      "effect": "allow",
+      "description": "Procurement may update Supplier Orders",
+      "category": "Procurement access"
+    },
+    {
+      "id": "POL054",
+      "subject_type": "group",
+      "subject_id": "G019",
+      "resource_id": "R013",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Procurement may not administer Supplier Orders",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL055",
+      "subject_type": "group",
+      "subject_id": "G020",
+      "resource_id": "R017",
+      "action": "read",
+      "effect": "allow",
+      "description": "Privacy Office may review Privacy Requests",
+      "category": "Privacy access"
+    },
+    {
+      "id": "POL056",
+      "subject_type": "group",
+      "subject_id": "G020",
+      "resource_id": "R017",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Privacy Office administration requires separate approval",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL057",
+      "subject_type": "group",
+      "subject_id": "G021",
+      "resource_id": "R014",
+      "action": "read",
+      "effect": "allow",
+      "description": "Risk Management may review Legal Case Files",
+      "category": "Risk oversight"
+    },
+    {
+      "id": "POL058",
+      "subject_type": "group",
+      "subject_id": "G021",
+      "resource_id": "R016",
+      "action": "write",
+      "effect": "deny",
+      "description": "Risk Management may not modify Customer Support Cases",
+      "category": "Independent oversight"
+    },
+    {
+      "id": "POL059",
+      "subject_type": "group",
+      "subject_id": "G022",
+      "resource_id": "R015",
+      "action": "read",
+      "effect": "allow",
+      "description": "Quality Assurance may review the Product Roadmap",
+      "category": "Quality assurance"
+    },
+    {
+      "id": "POL060",
+      "subject_type": "group",
+      "subject_id": "G022",
+      "resource_id": "R005",
+      "action": "write",
+      "effect": "deny",
+      "description": "Quality Assurance may not change source code",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL061",
+      "subject_type": "group",
+      "subject_id": "G023",
+      "resource_id": "R018",
+      "action": "write",
+      "effect": "allow",
+      "description": "Communications may update the Public Communications Plan",
+      "category": "Communications access"
+    },
+    {
+      "id": "POL062",
+      "subject_type": "group",
+      "subject_id": "G023",
+      "resource_id": "R018",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Communications may not administer publication controls",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL063",
+      "subject_type": "group",
+      "subject_id": "G024",
+      "resource_id": "R012",
+      "action": "admin",
+      "effect": "allow",
+      "description": "Cloud Operations may administer Security Event Logs",
+      "category": "Cloud operations"
+    },
+    {
+      "id": "POL064",
+      "subject_type": "group",
+      "subject_id": "G024",
+      "resource_id": "R012",
+      "action": "write",
+      "effect": "deny",
+      "description": "Cloud Operations write access to Security Event Logs is restricted",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL065",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R020",
+      "action": "read",
+      "effect": "allow",
+      "description": "Graduate Researchers may read Grant Proposals",
+      "category": "Research access"
+    },
+    {
+      "id": "POL066",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R020",
+      "action": "write",
+      "effect": "deny",
+      "description": "Graduate Researchers may not modify submitted Grant Proposals",
+      "category": "Research integrity"
+    },
+    {
+      "id": "POL067",
+      "subject_type": "group",
+      "subject_id": "G026",
+      "resource_id": "R019",
+      "action": "read",
+      "effect": "allow",
+      "description": "Student Assistants may review Admissions Records",
+      "category": "Academic access"
+    },
+    {
+      "id": "POL068",
+      "subject_type": "group",
+      "subject_id": "G027",
+      "resource_id": "R017",
+      "action": "read",
+      "effect": "allow",
+      "description": "Data Protection may review Privacy Requests",
+      "category": "Privacy access"
+    },
+    {
+      "id": "POL069",
+      "subject_type": "group",
+      "subject_id": "G027",
+      "resource_id": "R017",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Data Protection administration requires separate approval",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL070",
+      "subject_type": "group",
+      "subject_id": "G028",
+      "resource_id": "R014",
+      "action": "write",
+      "effect": "allow",
+      "description": "Contract Review may update Legal Case Files",
+      "category": "Legal access"
+    },
+    {
+      "id": "POL071",
+      "subject_type": "group",
+      "subject_id": "G028",
+      "resource_id": "R014",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Contract Review may not administer Legal Case Files",
+      "category": "Least privilege"
+    },
+    {
+      "id": "POL072",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R006",
+      "action": "read",
+      "effect": "allow",
+      "description": "Incident Responders may review the Incident Archive",
+      "category": "Incident response"
+    },
+    {
+      "id": "POL073",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R006",
+      "action": "write",
+      "effect": "deny",
+      "description": "Incident Responders require approval before changing archived evidence",
+      "category": "Evidence protection"
+    },
+    {
+      "id": "POL074",
+      "subject_type": "group",
+      "subject_id": "G030",
+      "resource_id": "R018",
+      "action": "write",
+      "effect": "allow",
+      "description": "Communications Approvers may publish the communications plan",
+      "category": "Communications access"
+    },
+    {
+      "id": "POL075",
+      "subject_type": "group",
+      "subject_id": "G030",
+      "resource_id": "R018",
+      "action": "admin",
+      "effect": "deny",
+      "description": "Communications Approvers may not change publication controls",
+      "category": "Separation of duties"
+    },
+    {
+      "id": "POL076",
+      "subject_type": "group",
+      "subject_id": "G025",
+      "resource_id": "R019",
+      "action": "read",
+      "effect": "allow",
+      "description": "Graduate Researchers may read Admissions Records",
+      "category": "Academic access"
+    },
+    {
+      "id": "POL077",
+      "subject_type": "group",
+      "subject_id": "G029",
+      "resource_id": "R023",
+      "action": "read",
+      "effect": "deny",
+      "description": "Incident Responders may not inspect the cloud control console",
+      "category": "Privileged access"
+    }
+  ]
+}

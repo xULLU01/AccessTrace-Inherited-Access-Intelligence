@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7BD03">
+  <title>AccessTrace | Inherited Access Intelligence</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <script src="{{ url_for('static', filename='vendor/cytoscape.min.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" data-page="overview">
+        <span class="brand-mark">AT</span><span class="brand-text">Access<span>Trace</span><small>ACCESS INTELLIGENCE</small></span>
+      </a>
+      <div class="side-caption">WORKSPACE</div>
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-symbol">⌂</span>Overview</button>
+        <button class="nav-link" data-page="scenarios"><span class="nav-symbol">◈</span>Scenario lab <span class="nav-count">8</span></button>
+        <button class="nav-link" data-page="analyze"><span class="nav-symbol">⌕</span>Access analysis</button>
+        <button class="nav-link" data-page="graph"><span class="nav-symbol">⌘</span>Network graph</button>
+        <button class="nav-link" data-page="builder"><span class="nav-symbol">＋</span>Environment studio</button>
+        <button class="nav-link" data-page="simulate"><span class="nav-symbol">⤳</span>What-if simulation</button>
+        <button class="nav-link" data-page="policies"><span class="nav-symbol">▤</span>Policy rules <span class="nav-count" id="nav-policy-count">—</span></button>
+        <button class="nav-link" data-page="data"><span class="nav-symbol">▦</span>Dataset explorer</button>
+      </nav>
+      <div class="side-bottom">
+        <div class="safe-box"><span class="safe-led"></span><div><b>Sandboxed sample</b><small>Fictional records · no directory connection</small></div></div>
+        <div class="side-meta">LOCAL ACCESS WORKSPACE<br>EXPLAINABLE DECISIONS · SAFE CHANGES</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><div class="crumb" id="breadcrumb">ACCESS INTELLIGENCE / OVERVIEW</div><h1 id="page-heading">Overview</h1></div>
+        <div class="top-right"><span class="api-status"><i id="api-led"></i><span id="api-label">Connecting…</span></span><button class="btn btn-ink" data-go="analyze">New analysis <b>↗</b></button></div>
+      </header>
+      <div id="toast" class="toast" role="status" hidden></div>
+
+      <section class="page active" id="page-overview">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="kicker yellow-kicker"><i></i> INHERITED ACCESS, MADE VISIBLE</div>
+            <h2>Trace the path.<br><em>Understand the rule.</em></h2>
+            <p>Explore a rich, fictional access environment. Follow direct and nested-group grants, evaluate explicit policy, and test changes without touching the source data.</p>
+            <div class="hero-buttons"><button class="btn btn-yellow" data-go="analyze">Analyze access <b>↗</b></button><button class="btn-text" data-go="graph">Explore the network <b>→</b></button></div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+            <div class="hero-wire wire-one"></div><div class="hero-wire wire-two"></div><div class="hero-wire wire-three"></div>
+            <div class="hero-node hn-user"><b>U</b><small>USER</small></div><div class="hero-node hn-group"><b>G</b><small>NESTED GROUP</small></div><div class="hero-node hn-resource"><b>R</b><small>RESOURCE</small></div>
+            <div class="hero-stamp">140 PEOPLE <span>·</span> 77 RULES</div>
+          </div>
+          <div class="hero-code">AT <span>/ 01</span></div>
+        </div>
+        <div class="section-head"><div><div class="kicker">SAMPLE ENVIRONMENT</div><h2>Access landscape</h2></div><span class="muted-small">Synthetic dataset · loaded from local JSON</span></div>
+        <div class="metric-grid">
+          <article class="metric"><div class="metric-label">USERS <span>U</span></div><strong id="count-users">—</strong><small>Fictional identities</small></article>
+          <article class="metric"><div class="metric-label">GROUPS <span>G</span></div><strong id="count-groups">—</strong><small>Nested role collections</small></article>
+          <article class="metric"><div class="metric-label">RESOURCES <span>R</span></div><strong id="count-resources">—</strong><small>Protected sample assets</small></article>
+          <article class="metric"><div class="metric-label">RELATIONSHIPS <span>↗</span></div><strong id="count-relations">—</strong><small>Membership + permission edges</small></article>
+          <article class="metric metric-dark"><div class="metric-label">POLICY RULES <span>§</span></div><strong id="count-policies">—</strong><small>Explicit allow / deny</small></article>
+        </div>
+        <div class="section-head lower"><div><div class="kicker">SIX CORE WORKFLOWS</div><h2>Start with a question</h2></div></div>
+        <div class="workflow-grid">
+          <button class="workflow" data-go="scenarios"><span class="workflow-no">01</span><span class="workflow-icon">◈</span><b>Scenario lab</b><small>Explore common access patterns or build a custom access check.</small><i>Open scenario lab ↗</i></button>
+          <button class="workflow" data-go="analyze"><span class="workflow-no">02</span><span class="workflow-icon">⌕</span><b>Analyze access</b><small>Show every valid path and applicable rule for one exact action.</small><i>Open analysis ↗</i></button>
+          <button class="workflow" data-go="graph"><span class="workflow-no">03</span><span class="workflow-icon">⌘</span><b>Explore the graph</b><small>Pan, zoom, filter and inspect the whole synthetic relationship network.</small><i>Open network ↗</i></button>
+          <button class="workflow" data-go="simulate"><span class="workflow-no">04</span><span class="workflow-icon">⤳</span><b>Model a change</b><small>Remove a membership or grant on a temporary copy, then compare results.</small><i>Open simulation ↗</i></button>
+          <button class="workflow" data-go="policies"><span class="workflow-no">05</span><span class="workflow-icon">§</span><b>Review every rule</b><small>Browse, search and filter the explicit policy catalog.</small><i>Open policy catalog ↗</i></button>
+          <button class="workflow" data-go="builder"><span class="workflow-no">06</span><span class="workflow-icon">＋</span><b>Shape the workspace</b><small>Add people, teams, resources, memberships, permissions, and rules in a local working copy.</small><i>Open environment studio ↗</i></button>
+        </div>
+        <div class="demo-strip"><div><span class="kicker">REFERENCE SCENARIO</span><b>Ali → Students → Department Members → Department Report</b><small>Read is permitted; inherited write access conflicts with an explicit restriction.</small></div><button class="btn btn-yellow" id="run-reference">Run reference scenario <b>↗</b></button></div>
+        <footer class="footer"><span>AccessTrace · Controlled sample only</span><span>Potential Violation describes a modeled policy conflict, not proof of a breach.</span></footer>
+      </section>
+
+      <section class="page" id="page-scenarios" hidden>
+        <div class="page-intro"><div><div class="kicker">ACCESS PATTERNS + CUSTOM CHECKS</div><h2>Scenario lab</h2><p>Choose a saved scenario or configure a person, resource, and action. AccessTrace traces the route and explains the applicable rules.</p></div><span class="page-index">01 <i>/ SCENARIOS</i></span></div>
+        <div class="scenario-notice"><b>Build an access check</b><span>Choose <strong>a person</strong> · <strong>a resource</strong> · <strong>an action</strong>. Use Environment Studio to add or adjust the working data, then return here to trace the updated result. Changes remain in this browser workspace and never alter the bundled sample files.</span></div>
+        <div class="scenario-workbench">
+          <form class="panel query-panel" id="scenario-form">
+            <div class="panel-title"><div><span class="eyebrow">CUSTOM SCENARIO</span><h3>Ask an access question</h3></div><span class="card-code">LAB—01</span></div>
+            <label for="scenario-question">Check name (optional)</label><input id="scenario-question" placeholder="Example: Intern source-code access">
+            <label for="scenario-department">Person category</label><select id="scenario-department" required></select>
+            <label for="scenario-user">Person</label><select id="scenario-user" required></select>
+            <label for="scenario-resource-category">Resource category</label><select id="scenario-resource-category" required></select>
+            <label for="scenario-resource">Protected resource</label><select id="scenario-resource" required></select>
+            <label for="scenario-action">Requested action</label><select id="scenario-action"><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select>
+            <button class="btn btn-yellow btn-wide" type="submit">Check this scenario <b>↗</b></button>
+          </form>
+          <div class="panel result-panel" id="scenario-result"><div class="empty-state"><div class="empty-logo">AT<span>?</span></div><h3>Ready to check access</h3><p>Choose a person’s team/group and a resource department first to narrow the names. The result shows every valid route and matching rule.</p><div class="short-rule"></div><small>SCENARIO CHECK</small></div></div>
+        </div>
+        <div class="section-head lower"><div><div class="kicker">CURATED DEMONSTRATIONS</div><h2>Show these real patterns in the sample</h2></div><span class="muted-small">Select a card to run it instantly</span></div>
+        <div class="scenario-grid" id="scenario-cards"></div>
+      </section>
+
+      <section class="page" id="page-builder" hidden>
+        <div class="page-intro"><div><div class="kicker">LOCAL WORKSPACE · EDITABLE MODEL</div><h2>Environment studio</h2><p>Add people and relationships, then test them right away. New people are selected in Analysis and Graph; optionally place them in a team as you add them.</p></div><span class="page-index">06 <i>/ STUDIO</i></span></div>
+        <div class="builder-status panel"><div><span class="eyebrow" id="builder-state">BASE SAMPLE</span><h3 id="builder-summary">No local changes</h3><p>Local additions stay in this browser workspace. The bundled JSON files are never overwritten.</p></div><div class="builder-counts" id="builder-counts"></div><button class="btn btn-small" id="builder-reset" type="button">Reset to sample</button></div>
+        <div class="builder-grid">
+          <form class="panel builder-card" id="add-person-form"><span class="eyebrow">01 · PEOPLE</span><h3>Add a person</h3><label for="new-person-name">Display name</label><input id="new-person-name" required maxlength="80" placeholder="e.g. Jordan Lee"><label for="new-person-department">Department</label><input id="new-person-department" required maxlength="80" placeholder="e.g. Research"><label for="new-person-title">Role</label><input id="new-person-title" maxlength="80" placeholder="e.g. Student"><label for="new-person-team">Join a team now (optional)</label><select id="new-person-team"></select><button class="btn btn-small" type="submit">Add person</button></form>
+          <form class="panel builder-card" id="add-group-form"><span class="eyebrow">02 · TEAMS</span><h3>Add a team or group</h3><label for="new-group-name">Team name</label><input id="new-group-name" required maxlength="80" placeholder="e.g. Project Reviewers"><label for="new-group-department">Department</label><input id="new-group-department" required maxlength="80" placeholder="e.g. Research"><button class="btn btn-small" type="submit">Add team</button></form>
+          <form class="panel builder-card" id="add-resource-form"><span class="eyebrow">03 · RESOURCES</span><h3>Add a protected resource</h3><label for="new-resource-name">Resource name</label><input id="new-resource-name" required maxlength="80" placeholder="e.g. Project Files"><label for="new-resource-department">Department</label><input id="new-resource-department" required maxlength="80" placeholder="e.g. Research"><label for="new-resource-sensitivity">Sensitivity</label><select id="new-resource-sensitivity"><option>Internal</option><option>Confidential</option><option>Restricted</option></select><button class="btn btn-small" type="submit">Add resource</button></form>
+          <form class="panel builder-card" id="add-membership-form"><span class="eyebrow">04 · MEMBERSHIP</span><h3>Connect a person or nested group</h3><label for="new-member-type">Member type</label><select id="new-member-type"><option value="user">Person</option><option value="group">Team / group</option></select><label for="new-member-id">Member</label><select id="new-member-id" required></select><label for="new-membership-group">Belongs in team / group</label><select id="new-membership-group" required></select><button class="btn btn-small" type="submit">Add membership</button></form>
+          <form class="panel builder-card" id="add-permission-form"><span class="eyebrow">05 · PERMISSION</span><h3>Grant an exact action</h3><label for="new-permission-type">Grant to</label><select id="new-permission-type"><option value="group">Team / group</option><option value="user">Person</option></select><label for="new-permission-subject">Recipient</label><select id="new-permission-subject" required></select><label for="new-permission-resource">Resource</label><select id="new-permission-resource" required></select><label for="new-permission-action">Action</label><select id="new-permission-action"><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select><button class="btn btn-small" type="submit">Add permission</button></form>
+          <form class="panel builder-card" id="add-policy-form"><span class="eyebrow">06 · POLICY</span><h3>Define an allow or restriction</h3><label for="new-policy-type">Applies to</label><select id="new-policy-type"><option value="group">Team / group</option><option value="user">Person</option></select><label for="new-policy-subject">Person or team</label><select id="new-policy-subject" required></select><label for="new-policy-resource">Resource</label><select id="new-policy-resource" required></select><label for="new-policy-action">Action</label><select id="new-policy-action"><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select><label for="new-policy-effect">Decision</label><select id="new-policy-effect"><option value="allow">Allow</option><option value="deny">Deny</option></select><label for="new-policy-description">Plain-language intent</label><input id="new-policy-description" required maxlength="180" placeholder="Explain the rule in one sentence"><button class="btn btn-small" type="submit">Add policy rule</button></form>
+        </div>
+        <section class="panel builder-management"><div class="panel-title"><div><span class="eyebrow">WORKING-COPY MANAGEMENT</span><h3>Edit or remove a record</h3></div><span class="muted-small">Changes stay local</span></div><form id="edit-record-form"><div class="edit-record-controls"><label>Record type<select id="edit-kind"><option value="users">People</option><option value="groups">Teams</option><option value="resources">Resources</option><option value="memberships">Memberships</option><option value="permissions">Permission grants</option><option value="policies">Policy rules</option></select></label><label>Choose record<select id="edit-record" required></select></label><div id="edit-fields" class="edit-fields"></div><div class="edit-actions"><button class="btn btn-small btn-ink" type="submit">Save changes</button><button class="btn btn-small btn-danger" id="delete-record" type="button">Remove record</button></div></div></form><p class="builder-help">References are validated before saving. Remove dependent memberships, grants, or rules first before deleting a person, team, or resource.</p></section>
+        <div class="panel builder-history"><div class="panel-title"><div><span class="eyebrow">CURRENT WORKING COPY</span><h3>Local changes</h3></div><span id="builder-change-count" class="muted-small"></span></div><div id="builder-changes" class="builder-change-list"></div></div>
+      </section>
+
+      <section class="page" id="page-analyze" hidden>
+        <div class="page-intro"><div><div class="kicker">EXPLAINABLE ACCESS REVIEW</div><h2>Access analysis</h2><p>Exact-action evaluation · all valid direct and inherited paths · explicit rules only.</p></div><span class="page-index">01 <i>/ ANALYZE</i></span></div>
+        <div class="content-grid">
+          <form class="panel query-panel" id="analyze-form">
+            <div class="panel-title"><div><span class="eyebrow">REQUEST PARAMETERS</span><h3>Build an access query</h3></div><span class="card-code">A—01</span></div>
+            <label for="an-department">Person team / group <span>step 1</span></label><select id="an-department" required></select>
+            <label for="an-user">Person <span>step 2</span></label><select id="an-user" required></select>
+            <label for="an-resource-department">Resource department <span>step 1</span></label><select id="an-resource-department" required></select>
+            <label for="an-resource">Protected resource <span>step 2</span></label><select id="an-resource" required></select>
+            <label for="an-action">Requested action <span>read / write / admin</span></label><select id="an-action"><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select>
+            <div class="note-box"><b>Decision order</b><span>Invalid → No Effective Access → No Applicable Policy → deny precedence → Policy Compliant. No default-deny rule is assumed.</span></div>
+            <button class="btn btn-yellow btn-wide" type="submit">Run analysis <b>↗</b></button>
+          </form>
+          <div class="panel result-panel" id="analysis-result"><div class="empty-state"><div class="empty-logo">AT<span>?</span></div><h3>Awaiting a query</h3><p>Choose a user, resource, and action. The engine will show the modeled access paths and policies that actually apply.</p><div class="short-rule"></div><small>ANALYSIS OUTPUT</small></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-graph" hidden>
+        <div class="page-intro"><div><div class="kicker">INTERACTIVE CYTOSCAPE.JS VISUALIZATION</div><h2>Access network</h2><p>All entities and relationships in the current working copy. Drag nodes, pan, zoom, tap a node for details, or filter permission edges.</p></div><span class="page-index">02 <i>/ NETWORK</i></span></div>
+        <div class="graph-toolbar panel">
+          <label>Person category <select id="graph-person-category"></select></label>
+          <label>Story focus <select id="graph-user"></select></label>
+          <label>Action <select id="graph-action"><option value="all">All actions</option><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select></label>
+          <label>Resource area <select id="graph-resource-category"></select></label>
+          <label>Resource <select id="graph-resource"></select></label>
+          <label>Find a name <input id="graph-search" type="search" placeholder="Person, team, resource…"></label>
+          <button class="btn btn-small" id="graph-fit">Fit network</button><button class="btn btn-small btn-ink" id="graph-reset">Clear highlights</button>
+          <span class="graph-count" id="graph-count">Loading graph…</span>
+        </div>
+        <div class="graph-layout">
+          <div class="panel graph-panel"><div id="cy" aria-label="Interactive access graph"></div><div class="graph-legend"><span><i class="legend-user"></i>User</span><span><i class="legend-group"></i>Group</span><span><i class="legend-resource"></i>Resource</span><span><i class="legend-membership"></i>Membership</span><span><i class="legend-read"></i>Read</span><span><i class="legend-write"></i>Write</span><span><i class="legend-admin"></i>Admin</span></div></div>
+          <aside class="panel inspector" id="node-inspector"><span class="eyebrow">NODE INSPECTOR</span><div class="inspector-empty"><div>⌘</div><b>Select a graph node</b><small>Details and connected relationships appear here.</small></div></aside>
+        </div>
+        <div class="graph-foot"><span>Graph includes every entity in the current working copy; filters control the visible story.</span><span>Simulations use a temporary copy and leave your working copy unchanged.</span></div>
+      </section>
+
+      <section class="page" id="page-simulate" hidden>
+        <div class="page-intro"><div><div class="kicker">NON-DESTRUCTIVE WHAT-IF</div><h2>Change simulation</h2><p>Test supported removals on a deep copy and compare full analysis results before and after.</p></div><span class="page-index">03 <i>/ SIMULATE</i></span></div>
+        <div class="safety-banner"><span>⤳</span><div><b>Copy-based simulation</b><small>The simulation changes only a temporary copy. Your working copy and bundled sample stay unchanged.</small></div><strong>SAFE SAMPLE MODE</strong></div>
+        <div class="content-grid">
+          <form class="panel query-panel" id="simulate-form">
+            <div class="panel-title"><div><span class="eyebrow">SCENARIO PARAMETERS</span><h3>Configure a removal</h3></div><span class="card-code">S—03</span></div>
+            <label for="sim-department">Person team / group <span>step 1</span></label><select id="sim-department" required></select>
+            <label for="sim-user">Person <span>step 2</span></label><select id="sim-user" required></select>
+            <label for="sim-resource-department">Resource department <span>step 1</span></label><select id="sim-resource-department" required></select>
+            <label for="sim-resource">Protected resource <span>step 2</span></label><select id="sim-resource" required></select>
+            <label for="sim-action">Requested action</label><select id="sim-action"><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select>
+            <label for="sim-change">Change to test</label><select id="sim-change"><option value="remove_membership">Remove membership</option><option value="remove_permission">Remove permission grant</option></select>
+            <label for="sim-target-category" id="sim-target-category-label">Team / department</label><select id="sim-target-category" required></select>
+            <label for="sim-target" id="sim-target-label">Membership to remove</label><select id="sim-target" required></select>
+            <button class="btn btn-yellow btn-wide" type="submit">Run safe simulation <b>↗</b></button>
+          </form>
+          <div class="panel result-panel" id="simulation-result"><div class="empty-state"><div class="empty-logo">AT<span>↗</span></div><h3>No scenario yet</h3><p>Choose one membership or permission record to remove and compare the results.</p><div class="short-rule"></div><small>BEFORE / AFTER</small></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-policies" hidden>
+        <div class="page-intro"><div><div class="kicker">EXPLICIT SECURITY INTENT</div><h2>Policy rule catalog</h2><p>Every allow and deny rule is listed separately. Rules match exact resource and action; inherited group membership can make a group rule applicable.</p></div><span class="page-index">04 <i>/ RULES</i></span></div>
+        <div class="policy-stats"><div class="panel"><small>TOTAL RULES</small><b id="policy-total">—</b></div><div class="panel"><small>ALLOW RULES</small><b id="policy-allows">—</b></div><div class="panel"><small>DENY RULES</small><b id="policy-denies">—</b></div><div class="panel"><small>PRECEDENCE</small><b>Deny wins</b></div></div>
+        <div class="panel policy-panel">
+          <div class="filter-row"><input id="policy-search" type="search" placeholder="Search by person, team, resource, or intent…"><select id="policy-effect"><option value="all">Every rule</option><option value="allow">Allow only</option><option value="deny">Deny only</option></select><select id="policy-action"><option value="all">Every action</option><option value="read">Read</option><option value="write">Write</option><option value="admin">Admin</option></select><span id="policy-visible">Loading rules…</span></div>
+          <div class="table-scroll"><table class="data-table"><thead><tr><th>APPLIES TO</th><th>RESOURCE</th><th>ACTION</th><th>DECISION</th><th>RULE / INTENT</th></tr></thead><tbody id="policy-rows"></tbody></table></div>
+        </div>
+        <div class="policy-footnote"><b>Classification reminder</b> An applicable deny plus effective access produces Potential Violation. No applicable policy is not a violation. If no valid grant path exists, the result is No Effective Access, even if a policy applies.</div>
+      </section>
+
+      <section class="page" id="page-data" hidden>
+        <div class="page-intro"><div><div class="kicker">SYNTHETIC JSON RECORDS</div><h2>Dataset explorer</h2><p>Browse the current working-copy people, groups, resources, memberships, and grants. All records are fictional; no live directory is connected.</p></div><span class="page-index">05 <i>/ DATA</i></span></div>
+        <div class="data-toolbar panel"><select id="data-kind"><option value="users">People</option><option value="groups">Teams &amp; groups</option><option value="resources">Protected resources</option><option value="memberships">Memberships</option><option value="permissions">Permission grants</option></select><input id="data-search" type="search" placeholder="Find by name or category…"><span id="data-count"></span></div>
+        <div class="panel data-panel"><div class="table-scroll"><table class="data-table"><thead id="data-head"></thead><tbody id="data-rows"></tbody></table></div></div>
+      </section>
+
+      <footer class="global-footer"><span>AccessTrace · Controlled synthetic environment</span><span>Python · Flask · NetworkX · Cytoscape.js</span></footer>
+    </main>
+  </div>
+</body>
+</html>
