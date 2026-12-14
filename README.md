@@ -6,7 +6,37 @@ AccessTrace is a local educational prototype for exploring effective access. It 
 
 > **Data and scope:** The included records are synthetic. This project does not connect to Active Directory, Microsoft Entra ID, or any production directory or permissions system. Results are demonstrations of the model—not proof of a real security incident, access approval, or policy breach.
 
+## Screenshots
+
+### Overview
+
 ![AccessTrace overview](docs/previews/overview.png)
+
+### Complete network — all filters selected
+
+![Full synthetic network with All people, All actions, and All resources selected; 194 entities and 274 connections](docs/previews/full_network_all_selected.png)
+
+All filters are set to **All people**, **All actions**, and **All resources**. The view shows the complete synthetic graph: **194 entities and 274 relationships**. It is intentionally dense; use the focused graph to inspect one access route.
+
+### Network graph and result states
+
+| Focused access path | Compliant graph state | Violation graph state |
+|---|---|---|
+| ![Focused access graph](docs/previews/focused_access_graph.png) | ![Network with a compliant access highlight](docs/previews/graph_green_mood.png) | ![Network with a modeled violation highlight](docs/previews/graph_red_mood.png) |
+
+| Policy-compliant analysis | Potential-violation analysis | Neutral graph state |
+|---|---|---|
+| ![Policy-compliant access analysis](docs/previews/glassy_allowed.png) | ![Potential violation result](docs/previews/glassy_denied.png) | ![Neutral network graph](docs/previews/glassy_neutral.png) |
+
+### Other workflows
+
+| Scenario Lab | Inherited-access example |
+|---|---|
+| ![Scenario Lab](docs/previews/scenario_lab.png) | ![Inherited access scenario](docs/previews/scenario_inherited_overreach.png) |
+
+| Copy-based simulation | Searchable policy catalog | Environment Studio |
+|---|---|---|
+| ![Before-and-after simulation](docs/previews/simulation.png) | ![Policy catalog](docs/previews/policy_catalog.png) | ![Environment Studio](docs/previews/environment_studio.png) |
 
 ## Features
 
